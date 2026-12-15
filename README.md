@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Aditya2kk/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0835-image-overlap](https://github.com/Aditya2kk/LEETCODE/tree/master/0835-image-overlap) |
 | [1872-stone-game-viii](https://github.com/Aditya2kk/LEETCODE/tree/master/1872-stone-game-viii) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aditya2kk/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Minimax
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/Aditya2kk/LEETCODE/tree/master/0835-image-overlap) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aditya2kk/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Two Pointers
 |  |
 | ------- |
@@ -64,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Aditya2kk/LEETCODE/tree/master/0836-rectangle-overlap) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Aditya2kk/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Aditya2kk/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
