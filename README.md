@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0006-zigzag-conversion](https://github.com/Aditya2kk/LEETCODE/tree/master/0006-zigzag-conversion) |
 | [0940-distinct-subsequences-ii](https://github.com/Aditya2kk/LEETCODE/tree/master/0940-distinct-subsequences-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Aditya2kk/LEETCODE/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Sliding Window
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Aditya2kk/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0835-image-overlap](https://github.com/Aditya2kk/LEETCODE/tree/master/0835-image-overlap) |
+| [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1872-stone-game-viii](https://github.com/Aditya2kk/LEETCODE/tree/master/1872-stone-game-viii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aditya2kk/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Minimax
@@ -69,9 +71,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aditya2kk/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aditya2kk/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
+## Hash Table
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
