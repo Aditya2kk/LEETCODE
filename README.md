@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Aditya2kk/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/Aditya2kk/LEETCODE/tree/master/0006-zigzag-conversion) |
 | [0940-distinct-subsequences-ii](https://github.com/Aditya2kk/LEETCODE/tree/master/0940-distinct-subsequences-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
@@ -11,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Aditya2kk/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Aditya2kk/LEETCODE/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Linked List
 |  |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Aditya2kk/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/Aditya2kk/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
